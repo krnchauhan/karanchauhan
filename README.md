@@ -1,26 +1,89 @@
-## Hey there, I’m so glad you’re here!
+# 👋 Hi, I'm Karan Kumar Chauhan
 
-Welcome to my little corner of GitHub!  
-I’m passionate about growing in my career, picking up new tech skills, and making work life a *little* less overwhelming (and a lot more fun). Here, you'll find:
+### 🚀 Data Science | AI & Machine Learning | Data Analytics
 
-- 🛠️ Projects I’m building or contributing to  
-- 📚 Things I’ve learned while juggling work, deadlines, and debugging  
-- 🌱 Bits of inspiration for anyone trying to survive—and thrive—in the corporate jungle  
+I'm a Computer Science undergraduate specializing in Data Science, passionate about AI, Machine Learning and Data Analytics.
 
-Whether you're here to find useful code, get inspired, or just see how someone else is figuring it all out—you’re in the right place! 🫶
+- 🤖 Exploring Artificial Intelligence and Machine Learning
+- 📊 Building Data Analytics projects
+- 💻 Working with Python, C++ and SQL
+- 🌱 Always learning and growing.
 
-**Let’s connect, learn, and grow together—one repo at a time.**  
-You bring the snacks, I’ll bring the code 🍪💻
+## 🌐 Connect With Me
 
+<p align="left">
+<a href="https://linkedin.com/in/krn18">
+<img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
+</a>
+<a href="https://github.com/coderrzkaran18">
+<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
+</a>
+</p>
 
-## 🌐 Socials: 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/krn18/) 
+## 💻 Programming Languages
 
-## 💻 Tech Stack:
-![Python](https://img.shields.io/badge/python-3670A0?style=plastic&logo=python&logoColor=ffdd54)  ![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=plastic&logo=mysql&logoColor=white) ![Canva](https://img.shields.io/badge/Canva-%2300C4CC.svg?style=plastic&logo=Canva&logoColor=white) ![Adobe Premiere Pro](https://img.shields.io/badge/Adobe%20Premiere%20Pro-9999FF.svg?style=plastic&logo=Adobe%20Premiere%20Pro&logoColor=white) ![Matplotlib](https://img.shields.io/badge/Matplotlib-%23ffffff.svg?style=plastic&logo=Matplotlib&logoColor=black) ![NumPy](https://img.shields.io/badge/numpy-%23013243.svg?style=plastic&logo=numpy&logoColor=white) ![Pandas](https://img.shields.io/badge/pandas-%23150458.svg?style=plastic&logo=pandas&logoColor=white) ![Plotly](https://img.shields.io/badge/Plotly-%233F4F75.svg?style=plastic&logo=plotly&logoColor=white) ![Power Bi](https://img.shields.io/badge/power_bi-F2C811?style=plastic&logo=powerbi&logoColor=black) 
+<p align="left">
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" width="50" height="50" alt="Python"/>
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/cplusplus/cplusplus-original.svg" width="50" height="50" alt="C++"/>
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mysql/mysql-original.svg" width="50" height="50" alt="MySQL"/>
+</p>
 
----
-#
-[![](https://visitcount.itsvg.in/api?id=the-mansi-goel&icon=0&color=5)](https://visitcount.itsvg.in)
+## 🤖 AI & Machine Learning
 
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
+<p align="left">
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/scikitlearn/scikitlearn-original.svg" width="50" height="50" alt="Scikit-learn"/>
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/tensorflow/tensorflow-original.svg" width="50" height="50" alt="TensorFlow"/>
+<img src="https://img.shields.io/badge/Generative_AI-8E44AD?style=for-the-badge&logo=openai&logoColor=white" alt="Generative AI"/>
+<img src="https://img.shields.io/badge/LLM-412991?style=for-the-badge&logo=huggingface&logoColor=white" alt="LLM"/>
+</p>
+
+## 📊 Data Analytics & Visualization
+
+<p align="left">
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/numpy/numpy-original.svg" width="50" height="50" alt="NumPy"/>
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/pandas/pandas-original.svg" width="50" height="50" alt="Pandas"/>
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/matplotlib/matplotlib-original.svg" width="50" height="50" alt="Matplotlib"/>
+<img src="https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black" alt="Power BI"/>
+<img src="https://img.shields.io/badge/Excel-217346?style=for-the-badge&logo=microsoftexcel&logoColor=white" alt="Excel"/>
+<img src="https://img.shields.io/badge/Plotly-3F4F75?style=for-the-badge&logo=plotly&logoColor=white" alt="Plotly"/>
+</p>
+
+## 🛠️ Tools & Technologies
+
+<p align="left">
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/vscode/vscode-original.svg" width="50" height="50" alt="VS Code"/>
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" width="50" height="50" alt="Git"/>
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/github/github-original.svg" width="50" height="50" alt="GitHub"/>
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/jupyter/jupyter-original.svg" width="50" height="50" alt="Jupyter"/>
+<img src="https://img.shields.io/badge/Google_Colab-F9AB00?style=for-the-badge&logo=googlecolab&logoColor=black" alt="Google Colab"/>
+<img src="https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white" alt="Streamlit"/>
+</p>
+
+## 🧠 Core Concepts
+
+- Object-Oriented Programming (OOP)
+- Data Structures & Algorithms
+- Regression, Classification & Clustering
+- Exploratory Data Analysis (EDA)
+- Model Evaluation
+- Prompt Engineering
+- LLM Fundamentals
+- Transformers Fundamentals
+
+## 📌 Featured Projects
+
+- Insurance Claims & Policy Analytics
+- Telecom Customer Churn Prediction
+- Cancer Risk Prediction
+- Sales Analysis Dashboard
+
+## 📊 GitHub Statistics
+
+<p align="center">
+<img src="https://github-readme-stats.vercel.app/api?username=coderrzkaran18&show_icons=true&theme=tokyonight&hide_border=true" height="180" alt="GitHub Stats"/>
+</p>
+
+<p align="center">
+<img src="https://github-readme-streak-stats.herokuapp.com/?user=coderrzkaran18&theme=tokyonight&hide_border=true" height="180" alt="GitHub Streak"/>
+</p>
+
